@@ -28,8 +28,8 @@ Also using a scale of 0-1 means we can do some basic mathematical operations on 
 
 ## Discrete Attributes
 Some attributes about a character really are discrete true/false values, or can be simplified as such for the purposes of this game. Some possible discrete attributes:
-* Proficient in <Tool>
-* Proficient in <Language>
+* Proficient in (Tool)
+* Proficient in (Language)
 * Wounded/Poisoned/Injured (This is time specific!)
 * Awake/Asleep (this is time specific!)
 
